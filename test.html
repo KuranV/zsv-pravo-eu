@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test: Právo EU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141414;--blue:#003399;--grey:#6e6e6e;--rule:#cfcfcf}
+*{box-sizing:border-box}
+html{background:#e6e5e0}
+body{margin:0;font-family:"IBM Plex Sans",Helvetica,Arial,sans-serif;color:var(--ink);font-size:10.6pt;line-height:1.4;font-variant-numeric:tabular-nums}
+
+.hint{max-width:210mm;margin:10mm auto 0;font-size:10pt;color:var(--grey)}
+.page{width:210mm;min-height:297mm;margin:6mm auto 10mm;padding:14mm 16mm 12mm;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+
+header{display:grid;grid-template-columns:1fr auto;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:3mm}
+header .t{font-size:17pt;font-weight:600;letter-spacing:-.01em;line-height:1.1}
+header .t small{display:block;font-size:9pt;font-weight:400;color:var(--grey);letter-spacing:.04em;text-transform:uppercase;margin-bottom:1.5mm}
+header .g{font-size:9pt;color:var(--grey);text-align:right;letter-spacing:.04em;text-transform:uppercase}
+header .g b{display:block;font-size:30pt;line-height:.9;color:var(--blue);font-weight:600;letter-spacing:0;text-transform:none}
+
+.fields{display:grid;grid-template-columns:2.4fr 1fr 1fr 1fr 1fr;column-gap:5mm;margin:4mm 0 2mm;font-size:8.5pt;color:var(--grey)}
+.fields div{border-bottom:1px solid var(--ink);padding-top:5mm}
+.instr{font-size:9pt;color:var(--grey);margin:2mm 0 1mm}
+
+.q{display:grid;grid-template-columns:8mm 1fr 10mm;column-gap:2mm;padding:3.6mm 0;border-top:1px solid var(--rule);break-inside:avoid;page-break-inside:avoid}
+.q .n{font-weight:600;color:var(--blue)}
+.q .pts{text-align:right;font-size:8.5pt;color:var(--grey);white-space:nowrap}
+.q p{margin:0 0 1.6mm}
+.opts{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;row-gap:.8mm;margin:0;padding:0;list-style:none}
+.opts.one{grid-template-columns:1fr}
+.opts li::before{content:attr(data-l) ")";display:inline-block;width:5.5mm;font-weight:500}
+
+footer{margin-top:3mm;font-size:8pt;color:var(--grey);display:flex;justify-content:space-between;border-top:2px solid var(--ink);padding-top:2mm}
+
+/* klíč */
+.key h2{font-size:13pt;font-weight:600;margin:6mm 0 2mm;color:var(--blue)}
+.key table{border-collapse:collapse;width:100%;font-size:10pt}
+.key th{text-align:left;font-weight:500;color:var(--grey);font-size:8pt;letter-spacing:.04em;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding:0 3mm 1.2mm 0}
+.key td{border-bottom:1px solid var(--rule);padding:1.6mm 3mm 1.6mm 0;vertical-align:top}
+.key td:first-child{width:10mm;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--rule);text-align:center;margin-top:2mm}
+.grid div{padding:1.6mm 0}
+.grid .h{color:var(--grey);font-size:8.5pt;border-bottom:1px solid var(--rule)}
+.grid .a{font-size:13pt;font-weight:600}
+
+@page{size:A4;margin:0}
+@media print{
+  html{background:#fff}
+  .hint{display:none}
+  .page{margin:0;box-shadow:none;page-break-after:always;break-after:page}
+  .page:last-child{page-break-after:auto;break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<p class="hint">Tisk: Ctrl+P, formát A4, okraje „žádné“, vypnout záhlaví a zápatí prohlížeče. Strana 1 = skupina A, strana 2 = skupina B, strana 3 = klíč (netisknout pro žáky).</p>
+
+<!-- ============ SKUPINA A ============ -->
+<section class="page">
+  <header>
+    <div class="t"><small>ZSV · 3. ročník</small>Test: Právo Evropské unie</div>
+    <div class="g">Skupina<b>A</b></div>
+  </header>
+  <div class="fields"><div>Jméno</div><div>Třída</div><div>Datum</div><div>Body&nbsp;/&nbsp;10</div><div>Známka</div></div>
+  <p class="instr">U každé otázky zakroužkuj jednu správnou odpověď. Čas: 10 minut.</p>
+
+  <div class="q"><div class="n">1</div><div>
+    <p>Která smlouva založila Evropské společenství uhlí a oceli (ESUO)?</p>
+    <ul class="opts"><li data-l="a">Římská smlouva</li><li data-l="b">Smlouva z Maastrichtu</li><li data-l="c">Pařížská smlouva</li><li data-l="d">Jednotný evropský akt</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">2</div><div>
+    <p>Ve kterém roce byly podepsány Římské smlouvy?</p>
+    <ul class="opts"><li data-l="a">1951</li><li data-l="b">1957</li><li data-l="c">1967</li><li data-l="d">1986</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">3</div><div>
+    <p>Která společenství založily Římské smlouvy?</p>
+    <ul class="opts"><li data-l="a">EHS a Euratom</li><li data-l="b">ESUO a EHS</li><li data-l="c">ES a EU</li><li data-l="d">EHS a Schengenský prostor</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">4</div><div>
+    <p>Proč šest států v roce 1951 dalo pod společný dohled právě uhlí a ocel?</p>
+    <ul class="opts one"><li data-l="a">byly to nejdražší suroviny na světovém trhu</li><li data-l="b">chtěly je společně vyvážet do USA</li><li data-l="c">nařídila jim to OSN</li><li data-l="d">bez nich se nedá zbrojit, společný dohled měl zabránit další válce</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">5</div><div>
+    <p>Kterou smlouvou vznikla Evropská unie a občanství EU?</p>
+    <ul class="opts"><li data-l="a">Jednotný evropský akt</li><li data-l="b">Smlouva z Maastrichtu</li><li data-l="c">Amsterdamská smlouva</li><li data-l="d">Smlouva z Nice</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">6</div><div>
+    <p>Od kterého roku je Listina základních práv EU právně závazná?</p>
+    <ul class="opts"><li data-l="a">2000</li><li data-l="b">2003</li><li data-l="c">2004</li><li data-l="d">2009</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">7</div><div>
+    <p>Na kterých dvou smlouvách stojí EU od Lisabonské smlouvy?</p>
+    <ul class="opts"><li data-l="a">Smlouva o EU a Smlouva o fungování EU</li><li data-l="b">Pařížská a Římská smlouva</li><li data-l="c">Smlouva o ES a Smlouva o Euratomu</li><li data-l="d">Ústava EU a Listina základních práv</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">8</div><div>
+    <p>Které tvrzení o směrnici platí?</p>
+    <ul class="opts one"><li data-l="a">platí v ČR přímo, bez českého zákona</li><li data-l="b">není závazná, je to jen rada</li><li data-l="c">je závazná co do výsledku, stát ji musí převést do svého práva</li><li data-l="d">je závazná jen pro jednu konkrétní firmu</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">9</div><div>
+    <p>Pravidla o náhradě za zpožděný let platí v ČR přímo, bez českého zákona. O jaký akt jde?</p>
+    <ul class="opts"><li data-l="a">nařízení</li><li data-l="b">směrnice</li><li data-l="c">doporučení</li><li data-l="d">stanovisko</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">10</div><div>
+    <p>GDPR je nařízení. Co z toho platí?</p>
+    <ul class="opts one"><li data-l="a">ČR ho musela přepsat do vlastního zákona, jinak by neplatilo</li><li data-l="b">je to jen doporučení, státy ho dodržovat nemusí</li><li data-l="c">platí v ČR přímo, zákon č. 110/2019 Sb. ho jen doplňuje</li><li data-l="d">platí jen pro státní úřady, ne pro firmy</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <footer><span>Právo EU · skupina A</span><span>celkem 10 bodů</span></footer>
+</section>
+
+<!-- ============ SKUPINA B ============ -->
+<section class="page">
+  <header>
+    <div class="t"><small>ZSV · 3. ročník</small>Test: Právo Evropské unie</div>
+    <div class="g">Skupina<b>B</b></div>
+  </header>
+  <div class="fields"><div>Jméno</div><div>Třída</div><div>Datum</div><div>Body&nbsp;/&nbsp;10</div><div>Známka</div></div>
+  <p class="instr">U každé otázky zakroužkuj jednu správnou odpověď. Čas: 10 minut.</p>
+
+  <div class="q"><div class="n">1</div><div>
+    <p>Která smlouva založila Evropské hospodářské společenství (EHS)?</p>
+    <ul class="opts"><li data-l="a">Pařížská smlouva</li><li data-l="b">Římská smlouva</li><li data-l="c">Smlouva z Maastrichtu</li><li data-l="d">Lisabonská smlouva</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">2</div><div>
+    <p>Ve kterém roce byla podepsána Pařížská smlouva o ESUO?</p>
+    <ul class="opts"><li data-l="a">1945</li><li data-l="b">1950</li><li data-l="c">1951</li><li data-l="d">1957</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">3</div><div>
+    <p>Kolik států podepsalo Pařížskou smlouvu i Římské smlouvy?</p>
+    <ul class="opts"><li data-l="a">4</li><li data-l="b">6</li><li data-l="c">9</li><li data-l="d">12</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">4</div><div>
+    <p>Co bylo hlavním cílem Evropského hospodářského společenství (1957)?</p>
+    <ul class="opts"><li data-l="a">společný trh a celní unie</li><li data-l="b">společná armáda</li><li data-l="c">společná měna euro</li><li data-l="d">společná ústava</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">5</div><div>
+    <p>Která smlouva udělala ze schengenských pravidel součást práva EU?</p>
+    <ul class="opts"><li data-l="a">Smlouva z Maastrichtu</li><li data-l="b">Smlouva z Nice</li><li data-l="c">Amsterdamská smlouva</li><li data-l="d">Jednotný evropský akt</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">6</div><div>
+    <p>Která smlouva zrušila rozdělení EU na tři pilíře?</p>
+    <ul class="opts"><li data-l="a">Smlouva z Maastrichtu</li><li data-l="b">Amsterdamská smlouva</li><li data-l="c">Smlouva z Nice</li><li data-l="d">Lisabonská smlouva</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">7</div><div>
+    <p>Kdy vstoupila v platnost Lisabonská smlouva?</p>
+    <ul class="opts"><li data-l="a">2004</li><li data-l="b">2007</li><li data-l="c">2009</li><li data-l="d">2013</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">8</div><div>
+    <p>Které tvrzení o nařízení platí?</p>
+    <ul class="opts one"><li data-l="a">každý stát ho musí nejdřív převést do svého zákona</li><li data-l="b">je závazné v celém rozsahu a platí přímo ve všech státech</li><li data-l="c">není závazné, je to jen názor orgánu EU</li><li data-l="d">je závazné jen pro adresáta, kterému je určeno</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">9</div><div>
+    <p>Právo vrátit zboží z e-shopu do 14 dnů muselo být podle evropského předpisu doplněno do českého občanského zákoníku. O jaký akt šlo?</p>
+    <ul class="opts"><li data-l="a">nařízení</li><li data-l="b">rozhodnutí</li><li data-l="c">doporučení</li><li data-l="d">směrnice</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <div class="q"><div class="n">10</div><div>
+    <p>Akt EU, který je závazný jen pro konkrétního adresáta (například jednu firmu), se jmenuje:</p>
+    <ul class="opts"><li data-l="a">nařízení</li><li data-l="b">směrnice</li><li data-l="c">rozhodnutí</li><li data-l="d">stanovisko</li></ul>
+  </div><div class="pts">1 b.</div></div>
+
+  <footer><span>Právo EU · skupina B</span><span>celkem 10 bodů</span></footer>
+</section>
+
+<!-- ============ KLÍČ ============ -->
+<section class="page key">
+  <header>
+    <div class="t"><small>Pro vyučujícího</small>Klíč a hodnocení</div>
+    <div class="g">Test<b>A/B</b></div>
+  </header>
+
+  <h2>Skupina A</h2>
+  <div class="grid">
+    <div class="h">1</div><div class="h">2</div><div class="h">3</div><div class="h">4</div><div class="h">5</div><div class="h">6</div><div class="h">7</div><div class="h">8</div><div class="h">9</div><div class="h">10</div>
+    <div class="a">c</div><div class="a">b</div><div class="a">a</div><div class="a">d</div><div class="a">b</div><div class="a">d</div><div class="a">a</div><div class="a">c</div><div class="a">a</div><div class="a">c</div>
+  </div>
+
+  <h2>Skupina B</h2>
+  <div class="grid">
+    <div class="h">1</div><div class="h">2</div><div class="h">3</div><div class="h">4</div><div class="h">5</div><div class="h">6</div><div class="h">7</div><div class="h">8</div><div class="h">9</div><div class="h">10</div>
+    <div class="a">b</div><div class="a">c</div><div class="a">b</div><div class="a">a</div><div class="a">c</div><div class="a">d</div><div class="a">c</div><div class="a">b</div><div class="a">d</div><div class="a">c</div>
+  </div>
+
+  <h2>Hodnocení</h2>
+  <div class="cols">
+    <table>
+      <thead><tr><th>Body</th><th>Známka</th></tr></thead>
+      <tbody>
+        <tr><td>10–9</td><td>1 výborně</td></tr>
+        <tr><td>8–7</td><td>2 chvalitebně</td></tr>
+        <tr><td>6–5</td><td>3 dobře</td></tr>
+        <tr><td>4–3</td><td>4 dostatečně</td></tr>
+        <tr><td>2–0</td><td>5 nedostatečně</td></tr>
+      </tbody>
+    </table>
+    <div style="font-size:9.5pt;line-height:1.5">
+      <p style="margin:6mm 0 2mm"><b>Pravidla</b></p>
+      <p style="margin:0 0 1.5mm">Každá otázka 1 bod, celkem 10 bodů.</p>
+      <p style="margin:0 0 1.5mm">Víc zakroužkovaných odpovědí u jedné otázky = 0 b.</p>
+      <p style="margin:0">Opravená odpověď platí, jen když je jasné, která je konečná.</p>
+    </div>
+  </div>
+
+  <footer><span>Právo EU · klíč</span><span>netisknout pro žáky</span></footer>
+</section>
+
+</body>
+</html>

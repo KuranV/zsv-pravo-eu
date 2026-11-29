@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Právo EU · ZSV 3. ročník</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141414;
+  --blue:#003399;
+  --grey:#6e6e6e;
+  --rule:#d6d6d6;
+  --paper:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--paper);overflow:hidden}
+body{font-family:"IBM Plex Sans",Helvetica,Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+
+#deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:center center}
+.slide{position:absolute;inset:0;padding:120px 120px 130px;display:none}
+.slide.active{display:block}
+
+/* opakující se prvky */
+#meta{position:absolute;left:120px;right:120px;bottom:52px;display:flex;justify-content:space-between;
+  border-top:2px solid var(--ink);padding-top:14px;font-size:20px;color:var(--grey);letter-spacing:.02em}
+#meta.hidden{visibility:hidden}
+
+/* typografie */
+.kicker{font-size:24px;font-weight:500;color:var(--blue);letter-spacing:.06em;text-transform:uppercase;margin:0 0 28px}
+h1{font-size:132px;line-height:.98;font-weight:600;letter-spacing:-.035em;margin:0}
+h2{font-size:68px;line-height:1.05;font-weight:600;letter-spacing:-.025em;margin:0 0 48px;max-width:1250px}
+p{margin:0}
+.lead{font-size:40px;line-height:1.3;max-width:1100px}
+.small{font-size:24px;line-height:1.4;color:var(--grey)}
+.blue{color:var(--blue)}
+
+/* fragmenty */
+.f{opacity:0;transition:opacity .25s ease}
+.f.on{opacity:1}
+
+/* titulní */
+.title .bar{width:140px;height:10px;background:var(--blue);margin-bottom:40px}
+.title h1{margin-top:150px}
+.title .sub{font-size:38px;margin-top:48px;color:var(--grey);max-width:1000px;line-height:1.3}
+
+/* otázka */
+.q h1{font-size:118px;max-width:1300px;margin-top:20px}
+.q .answers{margin-top:70px;display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:1360px}
+.q .answers p{font-size:32px;line-height:1.35;border-top:2px solid var(--blue);padding-top:18px}
+
+/* rok + fakta */
+.split{display:grid;grid-template-columns:560px 1fr;column-gap:60px;align-items:start}
+.year{font-size:250px;line-height:.8;font-weight:500;letter-spacing:-.05em;color:var(--blue);margin-top:-6px}
+.split h2{font-size:56px;margin-bottom:36px}
+.facts{display:grid;grid-template-columns:170px 1fr;margin:0;font-size:29px;line-height:1.35}
+.facts dt{color:var(--grey);padding:14px 0;border-top:1px solid var(--rule)}
+.facts dd{margin:0;padding:14px 0;border-top:1px solid var(--rule)}
+blockquote{margin:56px 0 0 620px;font-size:30px;line-height:1.4;border-left:6px solid var(--blue);padding-left:28px;max-width:800px}
+blockquote cite{display:block;font-style:normal;font-size:22px;color:var(--grey);margin-top:10px}
+.why{margin:52px 0 0 620px;font-size:32px;line-height:1.35;max-width:800px;border-left:6px solid var(--blue);padding-left:28px}
+
+/* video */
+.video .frame{margin-top:10px;border:2px solid var(--ink);height:360px;display:flex;flex-direction:column;justify-content:center;padding:0 60px}
+.video .frame .lbl{font-size:22px;color:var(--grey);letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+.video .frame a{font-size:40px;color:var(--blue);word-break:break-all;text-decoration:none;border-bottom:3px solid var(--blue);align-self:flex-start}
+.video .frame .empty{font-size:40px;color:var(--grey)}
+.video .task{margin-top:40px;font-size:32px}
+
+/* časová osa */
+.line{display:grid;grid-template-columns:repeat(5,1fr);column-gap:36px;margin-top:10px}
+.line .t{border-top:4px solid var(--ink);padding-top:22px}
+.line .t .y{font-size:76px;font-weight:500;letter-spacing:-.03em;color:var(--blue);line-height:1}
+.line .t .n{font-size:30px;font-weight:600;margin:16px 0 14px;line-height:1.15}
+.line .t .d{font-size:25px;line-height:1.38}
+.line .t .p{font-size:21px;color:var(--grey);margin-top:16px}
+
+/* Lisabon */
+.rows{border-bottom:1px solid var(--rule)}
+.rows .r{display:grid;grid-template-columns:300px 1fr;column-gap:60px;border-top:1px solid var(--rule);padding:26px 0;align-items:baseline}
+.rows .r .k{font-size:64px;font-weight:600;letter-spacing:-.03em;color:var(--blue);line-height:1}
+.rows .r .v{font-size:30px;line-height:1.38}
+.rows .r .v b{font-weight:600}
+.foot{margin-top:30px}
+
+/* primární × sekundární */
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:80px}
+.two .c{border-top:4px solid var(--ink);padding-top:26px}
+.two .c.sec{border-color:var(--blue)}
+.two .c h3{font-size:50px;font-weight:600;margin:0 0 22px;letter-spacing:-.02em}
+.two .c p{font-size:31px;line-height:1.38;margin-bottom:22px}
+.two .c p.small{font-size:25px}
+.rule-note{margin-top:46px;font-size:30px}
+
+/* tabulka */
+table{border-collapse:collapse;width:100%;font-size:29px}
+th{font-size:21px;font-weight:500;color:var(--grey);text-align:left;letter-spacing:.05em;text-transform:uppercase;padding:0 20px 14px 0;border-bottom:2px solid var(--ink)}
+td{padding:20px 20px 20px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.3}
+td:first-child{font-weight:600;width:250px}
+tr.hl td{color:var(--blue)}
+tr.no td{color:var(--grey)}
+
+/* GDPR */
+.gdpr .num{font-size:170px;font-weight:500;letter-spacing:-.05em;color:var(--blue);line-height:.85}
+.gdpr .split{grid-template-columns:560px 1fr}
+
+/* aktivita */
+.vote{display:grid;grid-template-columns:1fr 1fr;column-gap:70px;row-gap:34px}
+.vote .s{border-top:2px solid var(--ink);padding-top:16px;display:grid;grid-template-columns:56px 1fr;min-height:150px}
+.vote .s .i{font-size:30px;font-weight:600;color:var(--blue)}
+.vote .s .tx{font-size:30px;line-height:1.33}
+.vote .s .ans{grid-column:2;font-size:26px;color:var(--blue);font-weight:600;margin-top:12px}
+.vote .s .ans span{font-weight:400;color:var(--grey)}
+.howto{font-size:26px;color:var(--grey);margin:-26px 0 40px}
+
+/* test */
+.end h1{margin-top:60px;font-size:200px}
+.end .lead{margin-top:40px}
+.end .steps{margin-top:50px;font-size:32px;line-height:1.5;padding-left:0;list-style:none;counter-reset:s}
+.end .steps li{counter-increment:s;border-top:1px solid var(--rule);padding:10px 0;max-width:1100px}
+.end .steps li::before{content:counter(s);display:inline-block;width:50px;color:var(--blue);font-weight:600}
+.tq{border-top:2px solid var(--ink);padding-top:20px;margin-bottom:40px;display:grid;grid-template-columns:90px 1fr}
+.tq .i{font-size:48px;font-weight:600;color:var(--blue);line-height:1}
+.tq .qq{font-size:38px;line-height:1.25;font-weight:500;margin-bottom:20px;max-width:1200px}
+.tq ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 60px;font-size:31px;line-height:1.3}
+.tq ul.one{grid-template-columns:1fr}
+.tq li b{display:inline-block;width:42px;color:var(--blue);font-weight:600}
+.keyrow{display:grid;grid-template-columns:repeat(10,1fr);border-top:4px solid var(--ink);margin-top:20px;text-align:center}
+.keyrow div{padding:22px 0;border-bottom:1px solid var(--rule)}
+.keyrow .h{font-size:28px;color:var(--grey)}
+.keyrow .a{font-size:80px;font-weight:600;color:var(--blue);line-height:1}
+
+/* poznámky */
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:42vh;overflow:auto;background:#f3f2ee;border-top:3px solid var(--blue);
+  padding:18px 28px 22px;font-size:18px;line-height:1.5;display:none;z-index:10}
+#notes.show{display:block}
+#notes .h{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:6px}
+#notes ul{margin:0;padding-left:20px}
+.notes{display:none}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<!-- 1 -->
+<section class="slide title">
+  <div class="bar"></div>
+  <div class="kicker">Základy společenských věd · 3. ročník</div>
+  <h1>Právo<br>Evropské unie</h1>
+  <p class="sub">Zakládající smlouvy, jak se měnily a&nbsp;co je nařízení</p>
+  <aside class="notes"><ul>
+    <li>Představit se, říct, že hodina končí testem (ať dávají pozor).</li>
+    <li>Rovnou přepnout na otázku.</li>
+  </ul></aside>
+</section>
+
+<!-- 2 -->
+<section class="slide q">
+  <div class="kicker">Otázka do třídy</div>
+  <h1>Kolik českých zákonů pochází z&nbsp;EU?</h1>
+  <div class="answers">
+    <p class="f">Přesné číslo nikdo nemá. Záleží na tom, co a&nbsp;jak počítáme.</p>
+    <p class="f">Nařízení EU v&nbsp;českých zákonech vůbec nenajdete. Platí přímo, bez českého zákona.</p>
+  </div>
+  <aside class="notes"><ul>
+    <li>Nechat 3–4 lidi hádat procenta, tipy napsat na tabuli, na konci hodiny se k nim vrátit.</li>
+    <li>Často se cituje „80 %“: Jacques Delors (předseda Komise) v roce 1988 řekl, že do 10 let bude z EU asi 80 % hospodářské legislativy. Šlo o odhad do budoucna, ne o změřené číslo.</li>
+    <li>Pointa: část práva EU do českých zákonů musíme převést (směrnice), část platí rovnou (nařízení). K tomu se dnes dostaneme.</li>
+  </ul></aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="split">
+    <div class="year">1951</div>
+    <div>
+      <div class="kicker">Pařížská smlouva</div>
+      <h2>Evropské společenství uhlí a&nbsp;oceli (ESUO)</h2>
+      <dl class="facts">
+        <dt>Podpis</dt><dd>18.&nbsp;4.&nbsp;1951, Paříž</dd>
+        <dt>Platnost</dt><dd>1952–2002, uzavřena na 50 let</dd>
+        <dt>Státy</dt><dd>Francie, Západní Německo, Itálie, Belgie, Nizozemsko, Lucembursko</dd>
+      </dl>
+    </div>
+  </div>
+  <blockquote class="f">„…jakákoli válka mezi Francií a&nbsp;Německem bude nejen nemyslitelná, ale i&nbsp;materiálně nemožná.“<cite>Schumanova deklarace, 9.&nbsp;5.&nbsp;1950</cite></blockquote>
+  <aside class="notes"><ul>
+    <li>Proč uhlí a ocel: bez nich se nedá zbrojit. Kdo je dá pod společný dohled, těžko proti sobě povede válku.</li>
+    <li>9. 5. 1950 navrhl francouzský ministr zahraničí Robert Schuman. Proto je 9. května Den Evropy.</li>
+    <li>Nad státy stál Vysoký úřad (první předseda Jean Monnet), to byl předchůdce Komise.</li>
+    <li>Smlouva v roce 2002 vypršela, agendu převzalo Evropské společenství.</li>
+  </ul></aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="split">
+    <div class="year">1957</div>
+    <div>
+      <div class="kicker">Římské smlouvy</div>
+      <h2>EHS a&nbsp;Euratom</h2>
+      <dl class="facts">
+        <dt>Podpis</dt><dd>25.&nbsp;3.&nbsp;1957, Řím</dd>
+        <dt>Platnost</dt><dd>od 1.&nbsp;1.&nbsp;1958</dd>
+        <dt>EHS</dt><dd>Evropské hospodářské společenství: společný trh, celní unie</dd>
+        <dt>Euratom</dt><dd>společný výzkum a&nbsp;využití jaderné energie</dd>
+      </dl>
+    </div>
+  </div>
+  <p class="why f">Uhlí a&nbsp;ocel fungovaly. Další krok: propojit celé hospodářství.</p>
+  <aside class="notes"><ul>
+    <li>Stejná šestice států jako v roce 1951.</li>
+    <li>Předtím (1954) neprošel plán na společnou armádu, Evropské obranné společenství, odmítl ho francouzský parlament. Tak se šlo cestou ekonomiky.</li>
+    <li>EHS je přímý předchůdce dnešní EU. Smlouva o EHS se po mnoha změnách dnes jmenuje Smlouva o fungování EU.</li>
+    <li>Euratom existuje dodnes jako samostatné společenství.</li>
+    <li>Přechod: „Teď video, pak se podíváme, jak se smlouvy dál měnily.“</li>
+  </ul></aside>
+</section>
+
+<!-- 5 -->
+<section class="slide video">
+  <div class="kicker">Video · anglicky, s titulky</div>
+  <h2>From the EEC to today’s European Union</h2>
+  <div class="frame">
+    <div class="lbl">Odkaz</div>
+    <div id="vslot"><span class="empty">doplnit odkaz na video</span></div>
+  </div>
+  <p class="task">Při videu si zapište jednu věc, kterou jste nevěděli.</p>
+  <aside class="notes"><ul>
+    <li>TEPSA, EU History Explained, díl 10 (13:40). Klávesa V otevře YouTube v nové kartě.</li>
+    <li>Rychlost 1,25× (vyjde asi na 11 min), zapnout titulky.</li>
+    <li>Po videu jen 1–2 lidi: „Co jste si zapsali?“ Pak hned dál.</li>
+  </ul></aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">Jak se smlouvy měnily</div>
+  <h2>Pět smluv, které Unii přestavěly</h2>
+  <div class="line">
+    <div class="t f"><div class="y">1986</div><div class="n">Jednotný evropský akt</div><div class="d">Vnitřní trh do konce roku 1992. Víc rozhodování většinou.</div><div class="p">platnost 1987</div></div>
+    <div class="t f"><div class="y">1992</div><div class="n">Maastricht</div><div class="d">Vzniká Evropská unie. Tři pilíře, občanství EU, cesta k&nbsp;euru.</div><div class="p">platnost 1993</div></div>
+    <div class="t f"><div class="y">1997</div><div class="n">Amsterdam</div><div class="d">Schengen se stává součástí práva EU. Silnější Evropský parlament.</div><div class="p">platnost 1999</div></div>
+    <div class="t f"><div class="y">2001</div><div class="n">Nice</div><div class="d">Úprava institucí a&nbsp;hlasování před velkým rozšířením.</div><div class="p">platnost 2003</div></div>
+    <div class="t f"><div class="y">2007</div><div class="n">Lisabon</div><div class="d">Konec pilířů. SEU&nbsp;+&nbsp;SFEU, Listina je závazná.</div><div class="p">platnost 2009</div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Velký rok = podpis, šedý = kdy smlouva začala platit (všechny státy musí ratifikovat).</li>
+    <li>JEA: první velká změna Římských smluv. Cíl: volný pohyb zboží, osob, služeb a kapitálu.</li>
+    <li>Maastricht: EHS se přejmenovává na Evropské společenství (ES). Pilíře: 1. ES, 2. zahraniční a bezpečnostní politika, 3. justice a vnitro (spolupráce vlád).</li>
+    <li>Amsterdam: Schengen (bez kontrol na hranicích) byl do té doby dohoda mimo smlouvy.</li>
+    <li>Nice: v roce 2004 přibylo 10 států, mezi nimi ČR (vstup 1. 5. 2004).</li>
+    <li>Lisabon: detail na dalším slidu.</li>
+  </ul></aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">Lisabonská smlouva · podpis 2007, platnost 1.&nbsp;12.&nbsp;2009</div>
+  <h2>Na čem EU stojí dnes</h2>
+  <div class="rows">
+    <div class="r"><div class="k">SEU</div><div class="v"><b>Smlouva o&nbsp;Evropské unii.</b> Hodnoty, cíle, instituce, možnost z&nbsp;EU vystoupit (čl.&nbsp;50).</div></div>
+    <div class="r"><div class="k">SFEU</div><div class="v"><b>Smlouva o&nbsp;fungování EU.</b> Pravomoci, jednotlivé politiky, druhy právních aktů (čl.&nbsp;288).</div></div>
+    <div class="r"><div class="k">Listina</div><div class="v"><b>Listina základních práv EU.</b> Vyhlášena 2000 v&nbsp;Nice, od roku 2009 závazná, stejná právní síla jako smlouvy.</div></div>
+  </div>
+  <p class="small foot">Lisabon nahradil Smlouvu o Ústavě pro Evropu, kterou v roce 2005 odmítli voliči ve Francii a&nbsp;Nizozemsku.</p>
+  <aside class="notes"><ul>
+    <li>SEU a SFEU mají stejnou právní hodnotu.</li>
+    <li>SFEU je přejmenovaná a upravená Smlouva o ES (původně Římská smlouva o EHS).</li>
+    <li>EU dostala právní subjektivitu, pilíře zmizely.</li>
+    <li>Nové funkce: stálý předseda Evropské rady, vysoký představitel pro zahraniční věci.</li>
+    <li>Čl. 50 použila Velká Británie (brexit, odchod 31. 1. 2020).</li>
+    <li>ČR ratifikovala jako poslední: prezident Klaus podepsal 3. 11. 2009.</li>
+  </ul></aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">Druhy práva EU</div>
+  <h2>Smlouvy a&nbsp;to, co z&nbsp;nich vzniká</h2>
+  <div class="two">
+    <div class="c">
+      <h3>Primární právo</h3>
+      <p>Smlouvy, které mezi sebou uzavírají státy.</p>
+      <p class="small">Pařížská, Římské, JEA … Lisabon, přístupové smlouvy, Listina základních práv</p>
+    </div>
+    <div class="c sec">
+      <h3 class="blue">Sekundární právo</h3>
+      <p>Akty, které podle smluv přijímají orgány EU.</p>
+      <p class="small">nařízení, směrnice, rozhodnutí, doporučení, stanovisko</p>
+    </div>
+  </div>
+  <p class="rule-note f">Sekundární právo musí být v&nbsp;souladu s&nbsp;primárním. Jinak ho může zrušit Soudní dvůr EU.</p>
+  <aside class="notes"><ul>
+    <li>Přirovnání: smlouvy jsou něco jako ústava, sekundární právo jako zákony.</li>
+    <li>Sekundární právo navrhuje většinou Komise, schvaluje Evropský parlament a Rada EU (řádný legislativní postup).</li>
+  </ul></aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="kicker">Článek 288 SFEU</div>
+  <h2>Pět druhů aktů</h2>
+  <table>
+    <thead><tr><th>Akt</th><th>Je závazný?</th><th>Pro koho</th><th>Jak platí v ČR</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>Nařízení</td><td>ano, celý</td><td>pro všechny</td><td>přímo, bez českého zákona</td></tr>
+      <tr><td>Směrnice</td><td>jen výsledek</td><td>pro státy</td><td>stát ji musí převést do svého práva (transpozice)</td></tr>
+      <tr><td>Rozhodnutí</td><td>ano, celé</td><td>pro adresáta, pokud ho má</td><td>přímo</td></tr>
+      <tr class="no"><td>Doporučení</td><td>ne</td><td></td><td></td></tr>
+      <tr class="no"><td>Stanovisko</td><td>ne</td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  <aside class="notes"><ul>
+    <li>Nařízení: stejný text platí stejně v celé EU od daného dne.</li>
+    <li>Směrnice: EU řekne cíl a termín, stát si sám napíše zákon. Proto se v různých státech může lišit detail.</li>
+    <li>Rozhodnutí, příklad: pokuta Komise pro Google 2,42 mld. € (2017, srovnávač cen Google Shopping).</li>
+    <li>Doporučení a stanovisko: rada, názor, nikoho nezavazují.</li>
+  </ul></aside>
+</section>
+
+<!-- 10 -->
+<section class="slide gdpr">
+  <div class="split">
+    <div>
+      <div class="kicker">Příklad nařízení</div>
+      <div class="num">2016/<br>679</div>
+    </div>
+    <div>
+      <h2>GDPR, obecné nařízení o&nbsp;ochraně osobních údajů</h2>
+      <dl class="facts">
+        <dt>Přijato</dt><dd>27.&nbsp;4.&nbsp;2016</dd>
+        <dt>Platí</dt><dd>od 25.&nbsp;5.&nbsp;2018, ve všech státech EU stejně</dd>
+        <dt>V ČR</dt><dd>přímo. Zákon č.&nbsp;110/2019&nbsp;Sb. jen doplňuje, co GDPR nechává na státech.</dd>
+      </dl>
+      <p class="why f" style="margin-left:0">Souhlas se zpracováním údajů na sociálních sítích můžete v&nbsp;ČR dát sami od 15 let.</p>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Otázka: „Kdo z vás někdy klikal na souhlas s cookies nebo se zpracováním údajů?“</li>
+    <li>15 let: GDPR (čl. 8) dává obecně 16 let, ale státům dovolí jít až na 13. ČR zvolila 15 (zákon 110/2019 Sb.). V jiných státech je to jinak. To je výjimka, kde nařízení nechává volbu na státu.</li>
+    <li>Kdyby to byla směrnice, musel by každý stát napsat vlastní zákon o ochraně údajů.</li>
+  </ul></aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="kicker">Hlasování</div>
+  <h2>Nařízení, nebo směrnice?</h2>
+  <p class="howto">Jedna ruka nahoru: nařízení. Obě ruce: směrnice.</p>
+  <div class="vote">
+    <div class="s"><div class="i">1</div><div class="tx">V&nbsp;Itálii voláte a&nbsp;používáte data za stejné ceny jako doma.</div><div class="ans f">nařízení <span>o roamingu</span></div></div>
+    <div class="s"><div class="i">2</div><div class="tx">Nové telefony prodávané v&nbsp;EU musí od konce roku 2024 mít nabíjení přes USB-C.</div><div class="ans f">směrnice <span>(EU) 2022/2380</span></div></div>
+    <div class="s"><div class="i">3</div><div class="tx">Let do Barcelony přiletí o&nbsp;4 hodiny později. Aerolinka vám musí zaplatit náhradu.</div><div class="ans f">nařízení <span>(ES) č. 261/2004</span></div></div>
+    <div class="s"><div class="i">4</div><div class="tx">Zboží z&nbsp;e-shopu můžete do 14 dnů vrátit bez udání důvodu. Najdete to v&nbsp;občanském zákoníku.</div><div class="ans f">směrnice <span>2011/83/EU</span></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Každá situace: přečíst, 3 s na rozmyšlenou, hlasovat, odkrýt (šipka), jedna věta proč.</li>
+    <li>1: roaming za domácí ceny od 15. 6. 2017, platí přímo v celé EU.</li>
+    <li>2: směrnice mění starší směrnici o rádiových zařízeních, státy ji musely převést. Překvapení: hodně lidí tipuje nařízení.</li>
+    <li>3: náhrada při zpoždění 3 a více hodin, platí přímo, odvolat se na něj může každý cestující.</li>
+    <li>4: nápověda je v zadání. Je to v našem zákoně (§ 1829 OZ), protože ho tam ČR musela doplnit = směrnice.</li>
+  </ul></aside>
+</section>
+
+<!-- 12 -->
+<section class="slide end">
+  <div class="kicker">Zbytek hodiny</div>
+  <h1>Test</h1>
+  <ol class="steps">
+    <li>Čistý papír, nahoru jméno a&nbsp;třída.</li>
+    <li>Pod sebe čísla 1 až 10.</li>
+    <li>Ke každému číslu jen písmeno odpovědi, např. <b>1&nbsp;c</b>.</li>
+    <li>Telefony do tašky. Každý slide asi 2 minuty.</li>
+  </ol>
+  <aside class="notes"><ul>
+    <li>Počkat, až mají všichni papír a čísla 1–10 (max. 1 minuta).</li>
+    <li>Pak 5 slidů po 2 otázkách, na každý cca 2 minuty. Před přepnutím se zeptat: „Všichni?“</li>
+    <li>Na konci se dá krátce vrátit zpět, pokud někdo něco nestihl.</li>
+  </ul></aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="kicker">Test · otázky 1–2</div>
+  <div class="tq"><div class="i">1</div><div>
+    <p class="qq">Která smlouva založila Evropské společenství uhlí a&nbsp;oceli (ESUO)?</p>
+    <ul><li><b>a</b>Římská smlouva</li><li><b>b</b>Smlouva z&nbsp;Maastrichtu</li><li><b>c</b>Pařížská smlouva</li><li><b>d</b>Jednotný evropský akt</li></ul>
+  </div></div>
+  <div class="tq"><div class="i">2</div><div>
+    <p class="qq">Ve kterém roce byly podepsány Římské smlouvy?</p>
+    <ul><li><b>a</b>1951</li><li><b>b</b>1957</li><li><b>c</b>1967</li><li><b>d</b>1986</li></ul>
+  </div></div>
+  <aside class="notes"><ul><li>Řešení: 1 c, 2 b.</li></ul></aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="kicker">Test · otázky 3–4</div>
+  <div class="tq"><div class="i">3</div><div>
+    <p class="qq">Která společenství založily Římské smlouvy?</p>
+    <ul><li><b>a</b>EHS a&nbsp;Euratom</li><li><b>b</b>ESUO a&nbsp;EHS</li><li><b>c</b>ES a&nbsp;EU</li><li><b>d</b>EHS a&nbsp;Schengenský prostor</li></ul>
+  </div></div>
+  <div class="tq"><div class="i">4</div><div>
+    <p class="qq">Proč šest států v&nbsp;roce 1951 dalo pod společný dohled právě uhlí a&nbsp;ocel?</p>
+    <ul class="one"><li><b>a</b>byly to nejdražší suroviny na světovém trhu</li><li><b>b</b>chtěly je společně vyvážet do USA</li><li><b>c</b>nařídila jim to OSN</li><li><b>d</b>bez nich se nedá zbrojit, společný dohled měl zabránit další válce</li></ul>
+  </div></div>
+  <aside class="notes"><ul><li>Řešení: 3 a, 4 d.</li></ul></aside>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="kicker">Test · otázky 5–6</div>
+  <div class="tq"><div class="i">5</div><div>
+    <p class="qq">Kterou smlouvou vznikla Evropská unie a&nbsp;občanství EU?</p>
+    <ul><li><b>a</b>Jednotný evropský akt</li><li><b>b</b>Smlouva z&nbsp;Maastrichtu</li><li><b>c</b>Amsterdamská smlouva</li><li><b>d</b>Smlouva z&nbsp;Nice</li></ul>
+  </div></div>
+  <div class="tq"><div class="i">6</div><div>
+    <p class="qq">Od kterého roku je Listina základních práv EU právně závazná?</p>
+    <ul><li><b>a</b>2000</li><li><b>b</b>2003</li><li><b>c</b>2004</li><li><b>d</b>2009</li></ul>
+  </div></div>
+  <aside class="notes"><ul><li>Řešení: 5 b, 6 d.</li></ul></aside>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="kicker">Test · otázky 7–8</div>
+  <div class="tq"><div class="i">7</div><div>
+    <p class="qq">Na kterých dvou smlouvách stojí EU od Lisabonské smlouvy?</p>
+    <ul><li><b>a</b>Smlouva o&nbsp;EU a&nbsp;Smlouva o&nbsp;fungování EU</li><li><b>b</b>Pařížská a&nbsp;Římská smlouva</li><li><b>c</b>Smlouva o&nbsp;ES a&nbsp;Smlouva o&nbsp;Euratomu</li><li><b>d</b>Ústava EU a&nbsp;Listina základních práv</li></ul>
+  </div></div>
+  <div class="tq"><div class="i">8</div><div>
+    <p class="qq">Které tvrzení o&nbsp;směrnici platí?</p>
+    <ul class="one"><li><b>a</b>platí v&nbsp;ČR přímo, bez českého zákona</li><li><b>b</b>není závazná, je to jen rada</li><li><b>c</b>je závazná co do výsledku, stát ji musí převést do svého práva</li><li><b>d</b>je závazná jen pro jednu konkrétní firmu</li></ul>
+  </div></div>
+  <aside class="notes"><ul><li>Řešení: 7 a, 8 c.</li></ul></aside>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <div class="kicker">Test · otázky 9–10</div>
+  <div class="tq"><div class="i">9</div><div>
+    <p class="qq">Pravidla o&nbsp;náhradě za zpožděný let platí v&nbsp;ČR přímo, bez českého zákona. O&nbsp;jaký akt jde?</p>
+    <ul><li><b>a</b>nařízení</li><li><b>b</b>směrnice</li><li><b>c</b>doporučení</li><li><b>d</b>stanovisko</li></ul>
+  </div></div>
+  <div class="tq"><div class="i">10</div><div>
+    <p class="qq">GDPR je nařízení. Co z&nbsp;toho platí?</p>
+    <ul class="one"><li><b>a</b>ČR ho musela přepsat do vlastního zákona, jinak by neplatilo</li><li><b>b</b>je to jen doporučení, státy ho dodržovat nemusí</li><li><b>c</b>platí v&nbsp;ČR přímo, zákon č.&nbsp;110/2019&nbsp;Sb. ho jen doplňuje</li><li><b>d</b>platí jen pro státní úřady, ne pro firmy</li></ul>
+  </div></div>
+  <aside class="notes"><ul>
+    <li>Řešení: 9 a, 10 c.</li>
+    <li>„Kdo nestihl, má ještě chvilku.“ Pak papíry vybrat.</li>
+    <li>Další slide je řešení, ukázat až po vybrání.</li>
+  </ul></aside>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <div class="kicker">Až po odevzdání</div>
+  <h2>Řešení</h2>
+  <div class="keyrow">
+    <div class="h">1</div><div class="h">2</div><div class="h">3</div><div class="h">4</div><div class="h">5</div><div class="h">6</div><div class="h">7</div><div class="h">8</div><div class="h">9</div><div class="h">10</div>
+    <div class="a">c</div><div class="a">b</div><div class="a">a</div><div class="a">d</div><div class="a">b</div><div class="a">d</div><div class="a">a</div><div class="a">c</div><div class="a">a</div><div class="a">c</div>
+  </div>
+  <p class="small" style="margin-top:40px">Hodnocení: 10–9 výborně, 8–7 chvalitebně, 6–5 dobře, 4–3 dostatečně, 2–0 nedostatečně.</p>
+  <aside class="notes"><ul>
+    <li>Jen pokud zbyde čas po vybrání. Jinak řešení příště.</li>
+  </ul></aside>
+</section>
+
+<div id="meta"><span>Právo EU</span><span id="count"></span></div>
+</div>
+
+<div id="notes"><div class="h" id="nh"></div><div id="nb"></div></div>
+
+<script>
+// Sem vlož odkaz na video, např. "https://www.youtube.com/watch?v=..."
+const VIDEO = "https://www.youtube.com/watch?v=V_Mb3UJ0lcE";
+
+const deck = document.getElementById('deck');
+const slides = [...document.querySelectorAll('.slide')];
+const notes = document.getElementById('notes');
+let i = 0;
+
+function fit(){
+  const s = Math.min(innerWidth/1600, innerHeight/900);
+  deck.style.transform = 'translate(-50%,-50%) scale(' + s + ')';
+}
+function frags(s){ return [...s.querySelectorAll('.f')]; }
+
+function show(n, revealAll){
+  if (n < 0 || n >= slides.length) return;
+  slides[i].classList.remove('active');
+  i = n;
+  const s = slides[i];
+  frags(s).forEach(f => f.classList.toggle('on', !!revealAll));
+  s.classList.add('active');
+  document.getElementById('count').textContent = (i+1) + ' / ' + slides.length;
+  document.getElementById('meta').classList.toggle('hidden', i === 0);
+  const nt = s.querySelector('.notes');
+  document.getElementById('nh').textContent = 'Poznámky · slide ' + (i+1);
+  document.getElementById('nb').innerHTML = nt ? nt.innerHTML : '';
+  history.replaceState(null, '', '#' + (i+1));
+}
+function next(){
+  const h = frags(slides[i]).find(f => !f.classList.contains('on'));
+  if (h) { h.classList.add('on'); return; }
+  show(i+1);
+}
+function prev(){
+  const on = frags(slides[i]).filter(f => f.classList.contains('on'));
+  if (on.length) { on[on.length-1].classList.remove('on'); return; }
+  show(i-1, true);
+}
+
+document.addEventListener('keydown', e => {
+  const k = e.key;
+  if (['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(k)) { e.preventDefault(); next(); }
+  else if (['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)) { e.preventDefault(); prev(); }
+  else if (k === 'Home') show(0);
+  else if (k === 'End') show(slides.length-1, true);
+  else if (k === 'n' || k === 'N') notes.classList.toggle('show');
+  else if (k === 'f' || k === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+  else if ((k === 'v' || k === 'V') && VIDEO) window.open(VIDEO, '_blank');
+});
+
+if (VIDEO) {
+  const a = document.createElement('a');
+  a.href = VIDEO; a.target = '_blank'; a.textContent = VIDEO;
+  const slot = document.getElementById('vslot');
+  slot.innerHTML = ''; slot.appendChild(a);
+}
+
+addEventListener('resize', fit);
+fit();
+const start = parseInt(location.hash.slice(1), 10);
+slides[0].classList.add('active');
+show(start >= 1 && start <= slides.length ? start-1 : 0);
+</script>
+</body>
+</html>
