@@ -5,11 +5,28 @@
 **[→]** = zmáčknout šipku (další slide nebo odkrýt další věc na slidu). Šipku mačká ten, kdo zrovna nemluví.
 Na šipku jde i kliknout myší do pravé části obrazovky. Klávesa **F** = celá obrazovka, **V** = otevře video.
 
-Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
+Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný slide začínat.
+
+## Kdo co má
+
+| Slide | Téma | Mluví |
+|---|---|---|
+| 1 | Úvod | V a H |
+| 2 | Otázka do třídy | V a H |
+| 3 | Pařížská smlouva | **H** |
+| 4 | Římské smlouvy | **V** |
+| 5 | Video | V a H |
+| 6 | Jak se smlouvy měnily | **H** |
+| 7 | Lisabonská smlouva | **V** |
+| 8 | Primární a sekundární právo | **H** |
+| 9 | Druhy předpisů | **V** |
+| 10 | GDPR | **H** |
+| 11 | Nařízení, nebo směrnice? | **V** |
+| 12–18 | Test a řešení | V a H |
 
 ---
 
-## 0:00 · Úvod (slide 1)
+## Slide 1 · Úvod (0:00)
 
 *Na projektoru je titulní slide. Počkejte, až se třída utiší.*
 
@@ -25,7 +42,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 1:00 · Otázka do třídy (slide 2)
+## Slide 2 · Otázka do třídy (1:00)
 
 **H:** Začneme otázkou. Kolik českých zákonů podle vás pochází z Evropské unie? Řekněte nějaké procento. Klidně jen tipujte, špatná odpověď neexistuje.
 
@@ -54,17 +71,17 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 *Jen když někdo řekl 80 %:*
 **H:** Těch osmdesát procent se mimochodem cituje často. Řekl to v roce 1988 Jacques Delors, tehdejší předseda Evropské komise. Byl to ale jen odhad do budoucna, nikdo to nespočítal.
 
-**V:** Proč to tak je, pochopíte, až uvidíte, jak to celé začalo. A začalo to v roce 1951.
+**V:** Proč to tak je, pochopíte, až uvidíte, jak to celé začalo. A začalo to v roce 1951. To vám poví kolega.
 
 *[→ slide 3]*
 
 ---
 
-## 3:00 · Pařížská smlouva 1951 (slide 3)
+## Slide 3 · Pařížská smlouva (3:00) · mluví H
 
-**V:** Je rok 1950, pět let po válce. Evropa je rozbombardovaná. Francie a Německo spolu za posledních zhruba sedmdesát let válčily třikrát.
+**H:** Je rok 1950, pět let po válce. Evropa je rozbombardovaná. Francie a Německo spolu za posledních zhruba sedmdesát let válčily třikrát.
 
-**V:** Francouzský ministr zahraničí Robert Schuman proto 9. května 1950 přišel s nápadem: dejme uhlí a ocel pod společný dohled. Mimochodem, proto se 9. května slaví Den Evropy.
+**H:** Francouzský ministr zahraničí Robert Schuman proto 9. května 1950 přišel s nápadem: dejme uhlí a ocel pod společný dohled. Mimochodem, proto se 9. května slaví Den Evropy.
 
 **H:** Proč zrovna uhlí a ocel? Protože bez nich se tehdy nedalo zbrojit. Z oceli jsou tanky, děla i lodě, a na výrobu oceli potřebujete uhlí. Když tohle kontrolujete společně, nikdo nemůže potají zbrojit proti ostatním.
 
@@ -72,44 +89,44 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 **H:** Schuman to napsal takhle: „Jakákoli válka mezi Francií a Německem bude nejen nemyslitelná, ale i materiálně nemožná.“
 
-**V:** Z toho vznikla Pařížská smlouva. Podepsalo ji 18. dubna 1951 šest států. Vidíte je tady vlevo: Francie, Západní Německo, Itálie, Belgie, Nizozemsko a Lucembursko.
+**H:** Z toho vznikla Pařížská smlouva. Podepsalo ji 18. dubna 1951 šest států. Vidíte je tady na vlajkách: Francie, Západní Německo, Itálie, Belgie, Nizozemsko a Lucembursko.
 
-**V:** Vzniklo Evropské společenství uhlí a oceli, zkratka ESUO.
+**H:** Vzniklo Evropské společenství uhlí a oceli, zkratka ESUO.
 
 **H:** A teď to nejdůležitější: nad státy stál společný úřad, který mohl rozhodovat za ně. Státy se dobrovolně vzdaly části své moci. Přesně na tomhle principu EU funguje dodnes.
 
-**V:** Smlouva byla uzavřená na padesát let, takže v roce 2002 skončila.
+**H:** Smlouva byla uzavřená na padesát let, takže v roce 2002 skončila.
 
 *[→ slide 4]*
 
 ---
 
-## 5:30 · Římské smlouvy 1957 (slide 4)
+## Slide 4 · Římské smlouvy (5:30) · mluví V
 
-**H:** Uhlí a ocel fungovaly, a tak se stejných šest států rozhodlo jít dál. 25. března 1957 podepsaly v Římě dvě smlouvy. Proto se jim říká Římské smlouvy.
+**V:** Uhlí a ocel fungovaly, a tak se stejných šest států rozhodlo jít dál. 25. března 1957 podepsaly v Římě dvě smlouvy. Proto se jim říká Římské smlouvy. Platit začaly od 1. ledna 1958.
 
 **V:** První založila Evropské hospodářské společenství, zkratka EHS. Cílem byl společný trh. Mezi státy postupně zmizí cla a zboží, lidé, služby a peníze se můžou volně pohybovat.
 
-**H:** Druhá založila Euratom. To je spolupráce v jaderné energii, a mimochodem existuje dodnes.
-
-*[→]*
+**V:** Druhá založila Euratom. To je spolupráce v jaderné energii, a mimochodem existuje dodnes.
 
 **V:** Předtím se ty státy pokusily i o společnou armádu. To ale v roce 1954 odmítl francouzský parlament. Tak se šlo přes ekonomiku.
 
-**H:** EHS je přímý předchůdce dnešní Evropské unie. A smlouva o EHS po spoustě úprav platí dodnes, jen se jmenuje jinak. K tomu se ještě dostaneme.
+*[→]*
+
+**V:** EHS je přímý předchůdce dnešní Evropské unie. A smlouva o EHS po spoustě úprav platí dodnes, jen se jmenuje jinak. K tomu se ještě dostanu.
 
 *Jen když je na hodinách méně než 9 minut od začátku:*
 **V:** Zkuste se zamyslet: proč podle vás začala zrovna Francie s Německem?
 *Nechte odpovědět 1 až 2 lidi.*
 **V:** Přesně tak. Byly to dva největší nepřátelé a zároveň největší státy. Když se domluví ony, ostatní se přidají.
 
-**H:** Teď vám pustíme video. Je anglicky, s titulky, a ukazuje, co se dělo od Římských smluv až po dnešek. Pak na něj navážeme.
+**V:** Teď vám pustíme video. Je anglicky, s titulky, a ukazuje, co se dělo od Římských smluv až po dnešek. Pak na něj navážeme.
 
 *[→ slide 5]*
 
 ---
 
-## 9:00 · Video (slide 5)
+## Slide 5 · Video (9:00)
 
 **V:** Při videu si prosím zapište jednu věc, kterou jste nevěděli. Jednu, víc nechceme.
 
@@ -124,17 +141,17 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 *Max. 2 lidi.*
 **H:** Díky, to je dobrý postřeh.
 
----
-
-## 20:00 · Pět smluv (slide 6)
-
 *[→ slide 6]*
 
-**H:** Ve videu jste viděli, že se smlouvy pořád měnily. Ukážeme si pět nejdůležitějších. V prvním sloupci je rok podpisu, v posledním rok, kdy smlouva začala platit. Mezi tím ji musí schválit všechny státy.
+---
+
+## Slide 6 · Jak se smlouvy měnily (20:00) · mluví H
+
+**H:** Ve videu jste viděli, že se smlouvy pořád měnily. Ukážu vám pět nejdůležitějších. V prvním sloupci je rok podpisu, v posledním rok, kdy smlouva začala platit. Mezi tím ji musí schválit všechny státy.
 
 *[→ 1986]*
 
-**V:** Jednotný evropský akt, rok 1986. Cíl byl do konce roku 1992 dokončit vnitřní trh, tedy opravdu volný pohyb zboží, osob, služeb a peněz. A ve víc věcech se začalo hlasovat většinou, ne jednomyslně. Jeden stát už nemohl všechno zablokovat.
+**H:** Jednotný evropský akt, rok 1986. Cíl byl do konce roku 1992 dokončit vnitřní trh, tedy opravdu volný pohyb zboží, osob, služeb a peněz. A ve víc věcech se začalo hlasovat většinou, ne jednomyslně. Jeden stát už nemohl všechno zablokovat.
 
 *[→ 1992]*
 
@@ -142,7 +159,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 *[→ 1997]*
 
-**V:** Amsterdam, 1997. Schengen, tedy cestování bez kontrol na hranicích, se stává součástí práva EU. Do té doby to byla samostatná dohoda. Posílil se i Evropský parlament.
+**H:** Amsterdam, 1997. Schengen, tedy cestování bez kontrol na hranicích, se stává součástí práva EU. Do té doby to byla samostatná dohoda. Posílil se i Evropský parlament.
 
 *[→ 2001]*
 
@@ -150,21 +167,21 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 *[→ 2007]*
 
-**V:** A Lisabon, 2007. Platí od prosince 2009. Ten je dnes nejdůležitější, a proto má vlastní slide.
+**H:** A Lisabon, 2007. Platí od prosince 2009. Ten je dnes nejdůležitější, a proto má vlastní slide.
 
 *[→ slide 7]*
 
 ---
 
-## 23:30 · Lisabon (slide 7)
+## Slide 7 · Lisabonská smlouva (23:30) · mluví V
 
 **V:** Od Lisabonu stojí EU na dvou smlouvách, které mají stejnou váhu. První je SEU, Smlouva o Evropské unii. Píše se v ní, na jakých hodnotách EU stojí, třeba demokracie a lidská práva. Dál čeho chce EU dosáhnout, například mír a volný pohyb lidí. A jaké má EU orgány, třeba Evropský parlament nebo Komisi. Je tam i článek 50, podle kterého může stát z EU vystoupit. Ten použila Velká Británie při brexitu.
 
-**H:** Druhá je SFEU, Smlouva o fungování Evropské unie. To je ta stará Římská smlouva o EHS, jen hodně přepsaná a přejmenovaná. Stojí v ní, co EU smí dělat a jaké předpisy může vydávat. To je článek 288, k tomu se hned dostaneme.
+**V:** Druhá je SFEU, Smlouva o fungování Evropské unie. To je ta stará Římská smlouva o EHS, jen hodně přepsaná a přejmenovaná. Stojí v ní, co EU smí dělat a jaké předpisy může vydávat. To je článek 288, k tomu se za chvíli dostanu.
 
 **V:** A třetí je Listina základních práv EU. Sepsaná byla už v roce 2000, ale závazná je až od Lisabonu, tedy od roku 2009. Má stejnou sílu jako ty dvě smlouvy.
 
-**H:** Lisabon vlastně nahradil evropskou ústavu, kterou v roce 2005 odmítli v referendu Francouzi a Nizozemci. Pilíře z Maastrichtu zmizely a z EU se stal jeden celek.
+**V:** Lisabon vlastně nahradil evropskou ústavu, kterou v roce 2005 odmítli v referendu Francouzi a Nizozemci. Pilíře z Maastrichtu zmizely a z EU se stal jeden celek.
 
 **V:** A zajímavost na konec: Česko smlouvu schválilo jako úplně poslední stát. Prezident Klaus ji podepsal až 3. listopadu 2009.
 
@@ -172,33 +189,33 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 27:00 · Primární a sekundární právo (slide 8)
+## Slide 8 · Primární a sekundární právo (27:00) · mluví H
 
 **H:** Všechny smlouvy, o kterých jsme zatím mluvili, jsou takzvané primární právo. Uzavírají je mezi sebou státy.
 
-**V:** Podle těch smluv pak orgány EU přijímají další předpisy. Většinou je navrhne Evropská komise a schválí je Evropský parlament spolu s Radou. Tomu se říká sekundární právo.
+**H:** Podle těch smluv pak orgány EU přijímají další předpisy. Většinou je navrhne Evropská komise a schválí je Evropský parlament spolu s Radou. Tomu se říká sekundární právo.
 
 **H:** Zjednodušeně: smlouvy jsou něco jako ústava a sekundární právo je něco jako zákony.
 
 *[→]*
 
-**V:** A stejně jako zákon nesmí být v rozporu s ústavou, sekundární právo musí být v souladu se smlouvami. Když není, může ho Soudní dvůr EU zrušit.
+**H:** A stejně jako zákon nesmí být v rozporu s ústavou, sekundární právo musí být v souladu se smlouvami. Když není, může ho Soudní dvůr EU zrušit.
 
 *[→ slide 9]*
 
 ---
 
-## 28:30 · Pět druhů předpisů (slide 9)
+## Slide 9 · Druhy předpisů (28:30) · mluví V
 
-**H:** Jaké druhy předpisů EU může vydávat, říká článek 288 Smlouvy o fungování EU. Je jich pět.
+**V:** Jaké druhy předpisů EU může vydávat, říká článek 288 Smlouvy o fungování EU. Je jich pět.
 
 **V:** Nařízení je závazné celé a platí přímo ve všech státech. Stejný text platí ve stejný den v celé EU a nikdo ho nepřepisuje do českého zákona.
 
-**H:** Směrnice stanoví jen cíl a termín. Jak toho cíle stát dosáhne, je na něm. Musí si napsat nebo upravit vlastní zákon. Tomu se říká transpozice.
+**V:** Směrnice stanoví jen cíl a termín. Jak toho cíle stát dosáhne, je na něm. Musí si napsat nebo upravit vlastní zákon. Tomu se říká transpozice.
 
 **V:** Rozhodnutí je taky závazné celé, ale jen pro toho, komu je určené. Například když Evropská komise v roce 2017 dala Googlu pokutu 2,42 miliardy eur, bylo to rozhodnutí. Týkalo se jen Googlu.
 
-**H:** A doporučení a stanovisko nejsou závazné vůbec. Je to jen rada nebo názor.
+**V:** A doporučení a stanovisko nejsou závazné vůbec. Je to jen rada nebo názor.
 
 **V:** Pro test si zapamatujte hlavně tohle: nařízení platí přímo, směrnici musí stát převést do svého zákona.
 
@@ -206,31 +223,31 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 30:30 · GDPR (slide 10)
+## Slide 10 · GDPR (30:30) · mluví H
 
-**V:** Nejznámější nařízení je asi GDPR. Kdo z vás někdy odklikával souhlas se zpracováním osobních údajů nebo cookies? Zvedněte ruku.
+**H:** Nejznámější nařízení je asi GDPR. Kdo z vás někdy odklikával souhlas se zpracováním osobních údajů nebo cookies? Zvedněte ruku.
 
 *Počkejte na ruce.*
 
-**V:** Tak to bylo ono.
+**H:** Tak to bylo ono.
 
 **H:** GDPR je nařízení číslo 2016/679. Přijali ho v dubnu 2016 a od 25. května 2018 platí ve všech státech EU stejně. Česko ho nikam přepisovat nemuselo.
 
-**V:** Existuje sice český zákon číslo 110 z roku 2019, ale ten jen doplňuje věci, které GDPR nechává na jednotlivých státech.
+**H:** Existuje sice český zákon číslo 110 z roku 2019, ale ten jen doplňuje věci, které GDPR nechává na jednotlivých státech.
 
 *[→]*
 
 **H:** Třeba věk. Podle GDPR můžete sami souhlasit se zpracováním údajů na sociálních sítích od 16 let. Státy ale můžou tu hranici snížit, nejníž na 13. Česko zvolilo 15, takže vy už můžete.
 
-**V:** Kdyby GDPR byla směrnice, měl by každý stát vlastní zákon a pravidla by se mezi státy lišila mnohem víc.
+**H:** Kdyby GDPR byla směrnice, měl by každý stát vlastní zákon a pravidla by se mezi státy lišila mnohem víc.
 
 *[→ slide 11]*
 
 ---
 
-## 32:00 · Hlasování (slide 11)
+## Slide 11 · Nařízení, nebo směrnice? (32:00) · mluví V
 
-**H:** Teď je řada na vás. Přečteme čtyři situace a vy hlasujete. Jedna ruka nahoru znamená nařízení. Obě ruce nahoru znamenají směrnici.
+**V:** Teď je řada na vás. Přečtu čtyři situace a vy hlasujete. Jedna ruka nahoru znamená nařízení. Obě ruce nahoru znamenají směrnici.
 
 **V:** Jednička: v Itálii voláte a používáte data za stejné ceny jako doma. Nařízení, nebo směrnice? Hlasujte.
 
@@ -238,9 +255,9 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 *[→]*
 
-**H:** Nařízení. Roaming za domácí ceny platí přímo v celé EU od června 2017.
+**V:** Nařízení. Roaming za domácí ceny platí přímo v celé EU od června 2017.
 
-**H:** Dvojka: nové telefony prodávané v EU musí od konce roku 2024 mít nabíjení přes USB-C. Hlasujte.
+**V:** Dvojka: nové telefony prodávané v EU musí od konce roku 2024 mít nabíjení přes USB-C. Hlasujte.
 
 *[→]*
 
@@ -250,21 +267,21 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 *[→]*
 
-**H:** Nařízení, číslo 261 z roku 2004. Platí přímo, takže se na něj můžete odvolat u jakékoli aerolinky v EU.
+**V:** Nařízení, číslo 261 z roku 2004. Platí přímo, takže se na něj můžete odvolat u jakékoli aerolinky v EU.
 
-**H:** A čtyřka: zboží z e-shopu můžete do 14 dnů vrátit bez udání důvodu, a najdete to v občanském zákoníku. Hlasujte.
+**V:** A čtyřka: zboží z e-shopu můžete do 14 dnů vrátit bez udání důvodu, a najdete to v občanském zákoníku. Hlasujte.
 
 *[→]*
 
 **V:** Směrnice. Nápověda byla přímo v zadání. Je to v našem zákoně, protože to tam Česko muselo doplnit.
 
-**H:** Tohle bude i v testu.
+**V:** Tohle bude i v testu.
 
 *[→ slide 12]*
 
 ---
 
-## 35:00 · Test (slide 12)
+## Slide 12 · Test (35:00)
 
 **V:** A teď slíbený test. Vezměte si prosím čistý papír a nahoru napište jméno a třídu.
 
@@ -280,7 +297,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 36:00 · Otázky 1–2 (slide 13)
+## Slide 13 · Otázky 1–2 (36:00)
 
 **H:** Otázka jedna. Která smlouva založila Evropské společenství uhlí a oceli? A: Římská smlouva. B: Smlouva z Maastrichtu. C: Pařížská smlouva. D: Jednotný evropský akt.
 
@@ -294,7 +311,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 38:00 · Otázky 3–4 (slide 14)
+## Slide 14 · Otázky 3–4 (38:00)
 
 **H:** Otázka tři. Která společenství založily Římské smlouvy? A: EHS a Euratom. B: ESUO a EHS. C: ES a EU. D: EHS a Schengenský prostor.
 
@@ -308,7 +325,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 39:30 · Otázky 5–6 (slide 15)
+## Slide 15 · Otázky 5–6 (39:30)
 
 **H:** Otázka pět. Kterou smlouvou vznikla Evropská unie a občanství EU? A: Jednotný evropský akt. B: Smlouva z Maastrichtu. C: Amsterdamská smlouva. D: Smlouva z Nice.
 
@@ -322,7 +339,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 41:00 · Otázky 7–8 (slide 16)
+## Slide 16 · Otázky 7–8 (41:00)
 
 **H:** Otázka sedm. Na kterých dvou smlouvách stojí EU od Lisabonské smlouvy? A: Smlouva o EU a Smlouva o fungování EU. B: Pařížská a Římská smlouva. C: Smlouva o ES a Smlouva o Euratomu. D: Ústava EU a Listina základních práv.
 
@@ -336,7 +353,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 42:30 · Otázky 9–10 (slide 17)
+## Slide 17 · Otázky 9–10 (42:30)
 
 **H:** Otázka devět. Pravidla o náhradě za zpožděný let platí v ČR přímo, bez českého zákona. O jaký akt jde? A: nařízení. B: směrnice. C: doporučení. D: stanovisko.
 
@@ -350,7 +367,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ---
 
-## 44:00 · Konec (slide 18, jen když zbyde čas)
+## Slide 18 · Řešení (44:00, jen když zbyde čas)
 
 *[→ slide 18]*
 
@@ -368,10 +385,12 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ## Když se někdo zeptá
 
+Odpovídá ten, kdo má dané téma.
+
 | Otázka | Kdo | Co říct |
 |---|---|---|
-| „Co je ES?“ | **V** | „Evropské společenství. Tak se od Maastrichtu jmenovalo EHS. Od Lisabonu už neexistuje, je z něj Evropská unie.“ |
-| „Proč Británie odešla?“ | **H** | „Většina lidí v referendu v roce 2016 hlasovala pro odchod. Odešla podle článku 50 na konci ledna 2020.“ |
+| „Co je ES?“ | **H** | „Evropské společenství. Tak se od Maastrichtu jmenovalo EHS. Od Lisabonu už neexistuje, je z něj Evropská unie.“ |
+| „Proč Británie odešla?“ | **V** | „Většina lidí v referendu v roce 2016 hlasovala pro odchod. Odešla podle článku 50 na konci ledna 2020.“ |
 | „Může Česko nařízení odmítnout?“ | **V** | „Nemůže. Když je jednou přijaté, platí. Česko ale o něm hlasuje v Radě a mají tam hlas i čeští europoslanci.“ |
 | „Kdo vymyslel EU?“ | **H** | „Za otce zakladatele se považují hlavně Robert Schuman a Jean Monnet.“ |
 | Cokoli, co nevíte | **V** nebo **H** | „To teď z hlavy nevím. Zjistím to a řeknu vám příště.“ |
@@ -385,7 +404,7 @@ Test nikdy nezkracujte, potřebuje 10 minut. Škrtejte v tomhle pořadí:
 1. Otázku „proč Francie a Německo“ (slide 4) a rozhovor po videu.
 2. Video zastavte nejpozději ve 20. minutě.
 3. Na slidu 6 u Amsterdamu a Nice řekněte jen první větu.
-4. Slide 8 přeskočte. Na slidu 9 řekněte místo něj: **H:** „Tohle všechno přijímají orgány EU podle smluv a říká se tomu sekundární právo.“
+4. Slide 8 přeskočte. Na slidu 9 řekněte místo něj: **V:** „Tohle všechno přijímají orgány EU podle smluv a říká se tomu sekundární právo.“
 5. V hlasování nechte jen situace 1 a 2.
 
 Kontrola času: ve **20. minutě** začínáte slide 6, ve **32.** hlasování, ve **35.** test.
@@ -394,8 +413,6 @@ Kontrola času: ve **20. minutě** začínáte slide 6, ve **32.** hlasování, 
 
 Na konec hlasování (slide 11), bez šipky, jen říct:
 
-**V:** Bonus, pětka: v EU se nesmí prodávat jednorázová plastová brčka a příbory. Hlasujte.
-**H:** Směrnice, číslo 2019/904.
+**V:** Bonus, pětka: v EU se nesmí prodávat jednorázová plastová brčka a příbory. Hlasujte. … Směrnice, číslo 2019/904.
 
-**H:** Šestka: Komise dala Googlu pokutu 2,42 miliardy eur. Hlasujte.
-**V:** Chyták, ani jedno. Je to rozhodnutí, protože se týká jen jedné firmy.
+**V:** Šestka: Komise dala Googlu pokutu 2,42 miliardy eur. Hlasujte. … Chyták, ani jedno. Je to rozhodnutí, protože se týká jen jedné firmy.
