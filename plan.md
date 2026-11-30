@@ -10,7 +10,7 @@
   https://www.youtube.com/watch?v=V_Mb3UJ0lcE
   Odkaz už je v prezentaci, ve třídě ho otevře klávesa **V**.
   **Video si předem celé pusťte.** Neviděl jsem ho, obsah znám jen z popisu a z přepisu italské verze stejného dílu: 60. léta, celní unie, JEA 1986, Maastricht a tři pilíře, euro, neúspěšná ústava, rozšíření 2004/2007, Lisabon.
-  Video je delší než 10 minut, proto ho pusťte na **1,25×** (vyjde asi na 11 minut) s titulky. Nebo ho v 10:00 zastavte.
+  Pouštějte ho normální rychlostí (**1×**) s titulky. Celé má 13:40 a na to v hodině není čas, takže ho ve 20. minutě hodiny zastavte (bude zhruba v 11:00 videa, konec o Lisabonu pak doplní slidy 6 a 7).
 - Test je v prezentaci (slidy 12–17, řešení na slidu 18). Nic se netiskne, žáci píšou na čistý papír. Mějte u sebe pár volných papírů.
 - `test.html` je záloha pro případ, že nepůjde projektor, a slouží i jako klíč. Na projektoru je jen jedna verze, takže hlídejte opisování.
 - Vyzkoušejte projektor, zvuk a fullscreen (**F**).

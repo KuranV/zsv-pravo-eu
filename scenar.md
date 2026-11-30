@@ -113,9 +113,9 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 **V:** Při videu si prosím zapište jednu věc, kterou jste nevěděli. Jednu, víc nechceme.
 
-*H zmáčkne V (nebo klikne na žluté tlačítko), na YouTube dá celou obrazovku, rychlost 1,25× a titulky.*
+*H zmáčkne V (nebo klikne na tlačítko Pustit video), na YouTube dá celou obrazovku, normální rychlost (1×) a titulky.*
 
-*Video běží asi 11 minut. Ve 20. minutě hodiny ho zastavte, i když ještě neskončilo.*
+*Video má 13:40, celé se nestihne. Ve 20. minutě hodiny ho zastavte (bude zhruba v 11:00), i když ještě neskončilo.*
 
 *Po videu se vraťte do prezentace (Alt+Tab) a dejte zase F.*
 
@@ -130,7 +130,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 *[→ slide 6]*
 
-**H:** Ve videu jste viděli, že se smlouvy pořád měnily. Ukážeme si pět nejdůležitějších. Velké číslo je rok podpisu. Dole šedě je rok, kdy smlouva začala platit. Mezi tím ji musí schválit všechny státy.
+**H:** Ve videu jste viděli, že se smlouvy pořád měnily. Ukážeme si pět nejdůležitějších. V prvním sloupci je rok podpisu, v posledním rok, kdy smlouva začala platit. Mezi tím ji musí schválit všechny státy.
 
 *[→ 1986]*
 
