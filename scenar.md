@@ -113,7 +113,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 **V:** Při videu si prosím zapište jednu věc, kterou jste nevěděli. Jednu, víc nechceme.
 
-*H zmáčkne V (nebo klikne na tlačítko Pustit video), na YouTube dá celou obrazovku, normální rychlost (1×) a titulky.*
+*H zmáčkne V (nebo klikne na odkaz), na YouTube dá celou obrazovku, normální rychlost (1×) a titulky.*
 
 *Video má 13:40, celé se nestihne. Ve 20. minutě hodiny ho zastavte (bude zhruba v 11:00), i když ještě neskončilo.*
 
@@ -158,7 +158,7 @@ Hodina má 45 minut. Čas v nadpisu je, kdy byste měli daný blok začínat.
 
 ## 23:30 · Lisabon (slide 7)
 
-**V:** Od Lisabonu stojí EU na dvou smlouvách, které mají stejnou váhu. První je SEU, Smlouva o Evropské unii. Jsou v ní hodnoty, cíle a instituce. A taky článek 50, podle kterého může stát z EU vystoupit. Ten použila Velká Británie při brexitu.
+**V:** Od Lisabonu stojí EU na dvou smlouvách, které mají stejnou váhu. První je SEU, Smlouva o Evropské unii. Píše se v ní, na jakých hodnotách EU stojí, třeba demokracie a lidská práva. Dál čeho chce EU dosáhnout, například mír a volný pohyb lidí. A jaké má EU orgány, třeba Evropský parlament nebo Komisi. Je tam i článek 50, podle kterého může stát z EU vystoupit. Ten použila Velká Británie při brexitu.
 
 **H:** Druhá je SFEU, Smlouva o fungování Evropské unie. To je ta stará Římská smlouva o EHS, jen hodně přepsaná a přejmenovaná. Stojí v ní, co EU smí dělat a jaké předpisy může vydávat. To je článek 288, k tomu se hned dostaneme.
 

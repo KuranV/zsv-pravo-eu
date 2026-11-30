@@ -60,8 +60,6 @@ td.y{font-weight:700;white-space:nowrap}
 /* video */
 .vlink{font-size:32px;margin:10px 0 30px}
 .vlink a{color:var(--blue)}
-#play{display:inline-block;margin-top:50px;font:inherit;font-size:36px;font-weight:700;padding:18px 40px;
-  background:#ffcc00;border:2px solid #c9a000;border-radius:6px;cursor:pointer;color:var(--ink)}
 
 /* primární / sekundární */
 .box{border:2px solid var(--ink);padding:22px 30px;font-size:34px;line-height:1.35}
@@ -171,7 +169,6 @@ td.y{font-weight:700;white-space:nowrap}
   <p class="sm" style="margin:8px 0 0">TEPSA, EU History Explained, díl 10 · anglicky, s titulky · 13:40</p>
   <p class="vlink" id="vslot"></p>
   <p style="font-size:36px">Úkol: zapište si <b>jednu věc, kterou jste nevěděli</b>.</p>
-  <button id="play" title="klávesa V">▶ Pustit video</button>
   <aside class="notes"><ul>
     <li>V otevře YouTube v nové kartě. Normální rychlost (1×), titulky.</li>
     <li>Ve 20. minutě hodiny zastavit (asi 11:00 videa).</li>
@@ -203,7 +200,7 @@ td.y{font-weight:700;white-space:nowrap}
   <p style="font-size:36px;margin-bottom:30px">EU dnes stojí na třech dokumentech se stejnou právní silou:</p>
   <ol>
     <li><b>Smlouva o Evropské unii (SEU)</b>
-      <ul><li>hodnoty, cíle, instituce</li><li>čl. 50: vystoupení z EU (brexit)</li></ul></li>
+      <ul><li>hodnoty, na kterých EU stojí: demokracie, lidská práva, svoboda, rovnost</li><li>čeho chce EU dosáhnout: mír, volný pohyb lidí, společný trh</li><li>jaké má EU orgány: Parlament, Komise, Rada…</li><li>čl. 50: vystoupení z EU (brexit)</li></ul></li>
     <li><b>Smlouva o fungování EU (SFEU)</b>
       <ul><li>bývalá Římská smlouva o EHS, říká, co EU smí dělat</li><li>čl. 288: druhy předpisů</li></ul></li>
     <li><b>Listina základních práv EU</b>
@@ -432,10 +429,9 @@ document.addEventListener('keydown', e => {
 
 // klik: pravé dvě třetiny = dál, levá třetina = zpět
 document.addEventListener('click', e => {
-  if (e.target.closest('a, #play, #notes')) return;
+  if (e.target.closest('a, #notes')) return;
   (e.clientX < innerWidth / 3) ? prev() : next();
 });
-document.getElementById('play').addEventListener('click', openVideo);
 
 if (VIDEO) {
   const a = document.createElement('a');
